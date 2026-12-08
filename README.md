@@ -7,6 +7,8 @@ npm ci
 npm run dev
 ```
 
+Review deployment: https://quintessential-wellness-next-review.vercel.app/ (Vercel account access required).
+
 Open **http://localhost:3107**. Choose **Windowlight**, **Common Ground** or **Stillwater**. The collective leads with naturopathic care and Skin Health Club. The Services menu includes individual service pages. All phone, Jane, Maps and social links point to the destinations recovered from the existing review. No appointments are submitted by this app.
 
 ```sh
