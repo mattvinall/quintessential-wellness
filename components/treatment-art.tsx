@@ -1,0 +1,5 @@
+export function TreatmentArt({ kind }: { kind: 'deep' | 'percussion' }) {
+  return <svg className="treatment-art" viewBox="0 0 420 200" width="420" height="200" fill="none" aria-hidden="true">
+    {kind === 'deep' ? <><path className="art-fine" d="M90 188V66a36 36 0 0 1 72 0v122M76 188V66a50 50 0 0 1 100 0v122M62 188V66a64 64 0 0 1 128 0v122" /><path className="art-line" d="M173 125h170a13 13 0 0 1 13 13v9H162v-11a11 11 0 0 1 11-11ZM190 149l-14 38m157-38 14 38M162 117h-23a11 11 0 0 0-11 11v10h34M188 124c22-10 46-13 68-12 24 0 51 4 73 12" /><path className="art-fine" d="M206 93h48m-24-14v28M278 88h42" /></> : <><path className="art-line" d="m164 99 37-17 33 70-22 11-38-64M183 75l62-29a14 14 0 0 1 18 7l12 25a14 14 0 0 1-7 18l-63 29M276 63l19-9 18 38-19 9" /><path className="art-fine" d="M321 61c14 7 22 23 19 39M341 44c25 14 37 41 32 68M111 156c11-10 25-10 36 0s25 10 36 0M111 176c11-10 25-10 36 0s25 10 36 0" /><circle className="art-fine" cx="92" cy="66" r="27" /><path className="art-fine" d="M92 24v9m0 66v9M50 66h9m66 0h9M62 36l6 6m48 48 6 6" /></>}
+  </svg>;
+}

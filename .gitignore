@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.next-production/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+.vercel/
+.env*
+!.env.example
+playwright-report/
+test-results/
