@@ -1,0 +1,4 @@
+interface:
+  display_name: "Premium Site"
+  short_description: "Plan, compose and verify distinctive websites"
+  default_prompt: "Use $premium-site to create a distinctive website with a grounded art direction, sourced components, purposeful graphics and verified interactions."

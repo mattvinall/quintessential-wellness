@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Redesign"
+  short_description: "Refine product UI with purposeful color and depth"
+  default_prompt: "Use $design-redesign to refine this interface using existing components and accessible light and dark themes."

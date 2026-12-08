@@ -24,3 +24,7 @@ npm run qa -- http://localhost:3108
 The original repository and its QA script were inaccessible here; this standalone build includes its own focused equivalent. Original PRD access is still needed before reconciling source. See [design decisions, sources and production approvals](docs/LOCAL-DESIGN.md).
 
 All review pages remain noindex. This separate proposal is published from the private `mattvinall/quintessential-wellness-next-review` repository to a Git-connected Vercel review project of the same name. Pushes to `main` update the review site; branch pushes create previews. Vercel builds the static export with `npm run build` and serves `out/`. No DNS or live clinic domain is configured. January 14, 2027 remains the stated target, subject to client approvals.
+
+## Shared design skills
+
+The complete `design-redesign` and `premium-site` skill folders are included in [skills/](skills/README.md), with download and installation instructions for collaborators.
